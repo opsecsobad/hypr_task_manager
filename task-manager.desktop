@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Task Manager
+GenericName=System Monitor
+Comment=Monitor processes, performance, startup apps, users and services
+Exec=task-manager
+Icon=task-manager
+Terminal=false
+Categories=System;Monitor;GTK;
+Keywords=processes;performance;cpu;memory;kill;end task;services;startup;
+StartupWMClass=task-manager
